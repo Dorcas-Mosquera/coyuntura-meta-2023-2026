@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Si utiliza estas tablas o figuras, cite el informe original."
+title: "Coyuntura económica del Meta 2023-2026: tablas y figuras"
+type: dataset
+authors:
+  - family-names: "Caicedo Mosquera"
+    given-names: "Dorcas Saray"
+    orcid: "https://orcid.org/0000-0001-7061-5973"
+    affiliation: "Universidad de los Llanos"
+repository-code: "https://github.com/Dorcas-Mosquera/coyuntura-meta-2023-2026"
+keywords:
+  - economía regional
+  - coyuntura económica
+  - Meta
+  - Colombia
+preferred-citation:
+  type: report
+  title: "Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado"
+  authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+  year: 2026
+  version: "1.0"
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25137478"
